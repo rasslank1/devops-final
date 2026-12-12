@@ -3,7 +3,7 @@ set -e
 cd "$(dirname "$0")"
 
 echo "== Starting Minikube =="
-minikube status >/dev/null 2>&1 || minikube start
+minikube status >/dev/null 2>&1 || minikube start --memory=5120mb --cpus=3
 kubectl config use-context minikube
 
 echo "== Building webapp image inside Minikube =="
