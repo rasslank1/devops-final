@@ -4,3 +4,4 @@ metadata: { name: mysql-config }
 data:
   MYSQL_DATABASE: myappdb
   MYSQL_USER: myappuser
+  MYSQL_PASSWORD: DemoPass123
