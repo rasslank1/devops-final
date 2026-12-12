@@ -1,6 +1,7 @@
 Dockerfile
 .dockerignore
-target/
+target/*
+!target/*.jar
 .git
 .gitignore
 .mvn/
